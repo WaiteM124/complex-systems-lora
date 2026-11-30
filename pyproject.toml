@@ -46,7 +46,7 @@ train = [
   "peft==0.22.0",
   "bitsandbytes==0.50.2",
   "accelerate==1.16.0",
-  "datasets==4.8.5",
+  "datasets==5.2.0",
 ]
 
 [build-system]
