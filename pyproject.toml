@@ -42,7 +42,7 @@ train = [
   "unsloth==2026.11.12",
   "unsloth_zoo==2026.11.12",
   "transformers==5.17.0",
-  "trl==1.15.0",
+  "trl==1.19.0",
   "peft==0.22.0",
   "bitsandbytes==0.50.2",
   "accelerate==1.16.0",
