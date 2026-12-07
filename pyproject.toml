@@ -39,7 +39,7 @@ langfuse = [
 # <=5.17.0, trl <=1.15.0, datasets <5, torch <2.15). Torch itself comes from the
 # Kaggle image; the notebooks pin it to the installed build with a constraint.
 train = [
-  "unsloth==2026.11.12",
+  "unsloth==2026.12.3",
   "unsloth_zoo==2026.11.12",
   "transformers==5.17.0",
   "trl==1.15.0",
